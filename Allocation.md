@@ -9,8 +9,8 @@ Add assertion and exception-throwing consistency checks within each class, to gu
 
 Identified the following possible places to insert more asserts and exceptions:
 
-* Passenger constructor to do the thing
-* Prevent negative number of taxis
+* Passenger constructor to do the thing - Done
+* Prevent negative number of taxis - This can't happen as vehicles is a linked list.
 * Assert coordinates are not negative in addition to the exceptions
 * Anything else you can be bothered with
 
