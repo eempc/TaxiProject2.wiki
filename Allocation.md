@@ -11,8 +11,8 @@ Identified the following possible places to insert more asserts and exceptions:
 
 * Passenger constructor to do the thing - Done
 * Prevent negative number of taxis - This can't happen as vehicles is a linked list.
-* Assert coordinates are not negative in addition to the exceptions
-* Anything else you can be bothered with
+* Assert coordinates are not negative in addition to the exceptions - Location already does this.
+* Anything else you can be bothered with - I think I'm out of ideas.
 
 ### Exercise 16.27 (Alexander)
 Report on the statistical information that is being gathered by taxis and the passenger source; also on taxi idle time and missed pickups. Experiment with different numbers of taxis to see how the balance between these two sets of data varies. 
