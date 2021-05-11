@@ -4,6 +4,7 @@ Add assertion and exception-throwing consistency checks within each class, to gu
 Added new exception within Passenger to ensure that pickup and offload were not the same place.
 Added a test to ensure that Location could not be negative numbers.
 
+* Added an assert statement to the Taxi constructor to ensure that company is not equal to null.
 
 ## Exercise 16.27 (Alexander)
 Report on the statistical information that is being gathered by taxis and the passenger source; also on taxi idle time and missed pickups. Experiment with different numbers of taxis to see how the balance between these two sets of data varies.
@@ -15,7 +16,6 @@ Added functionality to ensure that number os taxis could not be zero or a negati
 ## Exercise 16.28 (Evelyn)
 Adapt the vehicle classes so that records are kept of the amount of time spent traveling to pickup locations and passenger destinations. Can you see a possible conflict here for shuttles?
 
-Implemented transit time count.
-Added the ability to count time spent travelling to the passenger and to the passenger's destination.
-Added print statements.
-Assert that company is not equal to null.
+* In the Vehicle method, new fields were added to count time spent travelling to the passenger and to the passenger's destination in the same way as the idle count.
+* In the taxi's act() method, there is a check for whether target location is set, which means the taxi is not idle. A further if-else check can see if there is a passenger or not. If there is a passenger, then increment the count of travel to destination. If there is no passenger, then increment count of travelling to a passenger.
+* Added print statements at the end of the simulation which retrieved the counts for each taxi.
