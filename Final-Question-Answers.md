@@ -17,7 +17,7 @@ Added functionality to ensure that number os taxis could not be zero or a negati
 ## Exercise 16.28 (Evelyn)
 Adapt the vehicle classes so that records are kept of the amount of time spent traveling to pickup locations and passenger destinations. Can you see a possible conflict here for shuttles?
 
-* In the Vehicle method, new fields were added to count time spent travelling to the passenger and to the passenger's destination in the same way as the idle count.
+* In the Vehicle method, new fields, getters and setters were added to count time spent travelling to the passenger and to the passenger's destination in the same way as the idle count.
 * In the taxi's act() method, there is a check for whether target location is set, which means the taxi is not idle. A further if-else check can see if there is a passenger or not. If there is a passenger, then increment the count of travel to destination. If there is no passenger, then increment count of travelling to a passenger.
 * Added print statements at the end of the Simulation class's run() method which retrieved the counts for each taxi and displays the figures.
 
