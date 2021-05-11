@@ -4,7 +4,8 @@ Add assertion and exception-throwing consistency checks within each class, to gu
 Added new exception within Passenger to ensure that pickup and offload were not the same place.
 Added a test to ensure that Location could not be negative numbers.
 
-* Added an assert statement to the Taxi constructor to ensure that company is not equal to null.
+* For the Taxi class, added an assert statement to the Taxi constructor to ensure that the company parameter is not equal to null.
+* Added a new exception to the Taxi class's setPickupLocation() method to check that the taxi has no taregt location when trying to set a new location.
 
 ## Exercise 16.27 (Alexander)
 Report on the statistical information that is being gathered by taxis and the passenger source; also on taxi idle time and missed pickups. Experiment with different numbers of taxis to see how the balance between these two sets of data varies.
