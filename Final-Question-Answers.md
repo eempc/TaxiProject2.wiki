@@ -8,8 +8,14 @@ Added a test to ensure that Location could not be negative numbers.
 ## Exercise 16.27 (Alexander)
 Report on the statistical information that is being gathered by taxis and the passenger source; also on taxi idle time and missed pickups. Experiment with different numbers of taxis to see how the balance between these two sets of data varies.
 
-
+Added functionality to ensure that number os taxis could not be zero or a negative number.
+** AQ to provide details on experiment effect on idle times **
+** Log idle times for taxis **
 
 ## Exercise 16.28 (Evelyn)
 Adapt the vehicle classes so that records are kept of the amount of time spent traveling to pickup locations and passenger destinations. Can you see a possible conflict here for shuttles?
 
+Implemented transit time count.
+Added the ability to count time spent travelling to the passenger and to the passenger's destination.
+Added print statements.
+Assert that company is not equal to null.
